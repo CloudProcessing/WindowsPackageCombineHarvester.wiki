@@ -18,4 +18,4 @@ as well as it stays there in case you're operating in oobe mode
 - to list all bundles without deleting anything
 ***
 
-![Parameters](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/img/260907231023.jpg)
+![Parameters](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/0346dbff2ea079fc214be032f0cfb5644620ea87/img/260907231023.jpg)
