@@ -6,7 +6,7 @@ respectful Appx Provisioned Package (Microsoft.Dism.Commands.AppxPackageObject) 
 Packages of different architecture within a bundle are being grouped by the same version, and descendingly sorted,
 showing you the actual and outdated packages, and in this case providing you the choice to make the decision to remove
 outdated packages only, or the whole bundle.
-The script should be run with administrative rights,
+The script should be run with administrative rights.
 ***
 You may use some switches (in any combinations):
 ### .\wpch.ps1 -log
@@ -16,3 +16,4 @@ as well as it stays there in case you're operating in oobe mode
 - to expose each object details, for better decision making
 ### .\wpch.ps1 -list
 - to list all bundles without deleting anything
+***
