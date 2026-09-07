@@ -17,5 +17,6 @@ as well as it stays there in case you're operating in oobe mode
 ### .\wpch.ps1 -list
 - to list all bundles without deleting anything
 ***
-
+You may want to uncomment some of these lines to make switch parameters permanent:
 ![Parameters](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/0346dbff2ea079fc214be032f0cfb5644620ea87/img/260907231023.jpg)
+
