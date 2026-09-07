@@ -7,7 +7,9 @@ Packages of different architecture within a bundle are being grouped by the same
 showing you the actual and outdated packages, and in this case providing you the choice to make the decision to remove
 outdated packages only, or the whole bundle.
 The script should be run with administrative rights,
+
 ***
+
 ### You may use some switches (in any combinations):
 .\wpch.ps1 -log
 - creates the log file in %PUBLIC%\Desktop so you can immediately check it,
