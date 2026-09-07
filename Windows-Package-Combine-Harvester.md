@@ -20,9 +20,9 @@ as well as it stays there in case you're operating in oobe mode
 ![Parameters](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/0346dbff2ea079fc214be032f0cfb5644620ea87/img/260907231023.jpg)
 ***
 In other words, check if your powershell session runs with Administrator rights. Check if you're able to run unsigned powershell scripts,
-### ``Get-ExecutionPolicy
+``Get-ExecutionPolicy
 If you can't,
-### ``Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
+``Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
 
 ### You may want to comment these lines to play with the script to learn how to use it better, not making any harm to your system.
 ![Harmful](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/7df0db0fa3ec494ca0c77ea0fbdf677510671395/img/260907235342.jpg)
