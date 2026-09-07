@@ -57,7 +57,7 @@ Whenever you select packages for removal, the script displays an updated list of
 If significant packages are removed, you may lose essential data or reach a state where reinstalling Windows is necessary.
 
 The script can help system administrators identify unwanted bloatware or package bundles on different Windows platforms and versions. However, after
-many experiments, I decided not to maintain a built-in ``blacklist`` or ``whitelist`` of potentially unwanted Appx bundles. A package that is unnecessary on one system may be required on another, depending on the Windows installation, edition, configuration, and user.
+many experiments, I decided not to maintain a built-in ``blacklist`` of potentially unwanted, or a ``whitelist`` of useful Appx bundles. A package that is unnecessary on one system may be required on another, depending on the Windows installation, edition, configuration, and the user.
 
 You are responsible for reviewing the removal list and for the actions you perform.
 
