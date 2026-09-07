@@ -8,7 +8,7 @@ showing you the actual and outdated packages, and in this case providing you the
 outdated packages only, or the whole bundle.
 The script should be run with administrative rights,
 
-****You may use some switches (in any combinations):
+# You may use some switches (in any combinations):
 .\wpch.ps1 -log
 - creates the log file in %PUBLIC%\Desktop so you can immediately check it,
 as well as it stays there in case you're operating in oobe mode
