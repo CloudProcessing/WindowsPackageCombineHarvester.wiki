@@ -17,3 +17,5 @@ as well as it stays there in case you're operating in oobe mode
 ### .\wpch.ps1 -list
 - to list all bundles without deleting anything
 ***
+
+![Parameters](img/260907231023.jpg)
