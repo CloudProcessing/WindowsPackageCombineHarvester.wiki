@@ -44,7 +44,7 @@ Run the script:
 ```
 Use the `Enter` key to browse software bundles one by one. Where available, you will be offered the choice to remove outdated versions only or remove the entire bundle.
 
-At each step, you can press `Space`, then press `Enter`, to proceed to the final confirmation stage.
+At each step, you can press `Space`, then press `Enter`, to skip browsing and proceed to the final confirmation stage.
 
 Whenever you select packages for removal, the script displays an updated list of the selected objects. No selected package is removed until the final stage, when the complete removal list is displayed one last time and you can either confirm removal or cancel.
 
