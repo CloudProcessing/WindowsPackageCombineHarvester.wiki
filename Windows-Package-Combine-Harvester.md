@@ -9,12 +9,12 @@ outdated packages only, or the whole bundle.
 The script should be run with administrative rights.
 ***
 You may use some switches (in any combinations):
-``` .\wpch.ps1 -log
+`` .\wpch.ps1 -log
 - creates the log file in %PUBLIC%\Desktop so you can immediately check it,
 as well as it stays there in case you're operating in oobe mode
-``` .\wpch.ps1 -verbose
+`` .\wpch.ps1 -verbose
 - to expose each object details, for better decision making
-``` .\wpch.ps1 -list
+`` .\wpch.ps1 -list
 - to list all bundles without deleting anything
 ### You may want to uncomment some of these lines to make switch parameters permanent:
 ![Parameters](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/0346dbff2ea079fc214be032f0cfb5644620ea87/img/260907231023.jpg)
