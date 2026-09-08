@@ -50,9 +50,7 @@ Whenever you select packages for removal, the script displays an updated list of
 
 > [!WARNING]
 > The script does not remove selected packages until final confirmation.
-> However, removal can affect Windows features, applications, data, recovery
-> behavior, or system stability. Do not remove a package unless you understand
-> its purpose on the specific computer.
+> However, removal can affect Windows features, applications, data, recovery behavior, or system stability. Do not remove a package unless you understand its purpose on the specific computer.
 
 If significant packages are removed, you may lose essential data or reach a state where reinstalling Windows is necessary.
 
@@ -67,7 +65,7 @@ For a safe first inspection, run:
 ```
 This lists package bundles and creates a log without attempting removal. It can help you understand how software is organized and how many outdated package versions are installed.
 
-Removing outdated versions only is in most cases harmless operation.
+Removing outdated versions only is in most cases a harmless operation.
 
 If you are unsure about the consequences of the removal, create a full-system backup or disk image before proceeding.
 
@@ -75,7 +73,7 @@ You can also run:
 ```powershell
 .\wpch.ps1 -log -verbose -list
 ```
-Review the output carefully and discuss it with best friends before removing packages.
+Review the output carefully and discuss it with best friends to build the significant packages removal list.
 
 ### You may want to comment out these lines to learn how the script works without allowing removal actions
 ![Removal](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/7df0db0fa3ec494ca0c77ea0fbdf677510671395/img/260907235342.jpg)
