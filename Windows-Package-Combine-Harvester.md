@@ -78,4 +78,4 @@ You can also run:
 Review the output carefully and discuss it with best friends before removing packages.
 
 ### You may want to comment out these lines to learn how the script works without allowing removal actions
-![Removal-related lines](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/7df0db0fa3ec494ca0c77ea0fbdf677510671395/img/260907235342.jpg)
+![Removal](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/7df0db0fa3ec494ca0c77ea0fbdf677510671395/img/260907235342.jpg)
