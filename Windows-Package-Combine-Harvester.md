@@ -49,8 +49,7 @@ At each step, you can press `Space`, then press `Enter`, to skip browsing and pr
 Whenever you select packages for removal, the script displays an updated list of the selected objects. No selected package is removed until the final stage, when the complete removal list is displayed one last time and you can either confirm removal or cancel.
 
 > [!WARNING]
-> The script does not remove selected packages until final confirmation.
-> However, removal can affect Windows features, applications, data, recovery behavior, or system stability. Do not remove a package unless you understand its purpose on the specific computer.
+> The script does not remove selected packages until final confirmation. However, removal can affect Windows features, applications, data, recovery behavior, or system stability. Do not remove a package unless you understand its purpose on the specific computer.
 
 If significant packages are removed, you may lose essential data or reach a state where reinstalling Windows is necessary.
 
