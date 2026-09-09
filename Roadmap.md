@@ -1,1 +1,0 @@
-Check [Issues](Issues) section to see the potential further development.
