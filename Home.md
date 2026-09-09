@@ -1,4 +1,4 @@
-```Windows Package Combine Harvester```
+### [Windows Package Combine Harvester](https://github.com/CloudProcessing/WindowsPackageCombineHarvester/blob/ff576647776e67c7b72948f30d3743fbd849024f/wpch.ps1)
 
 A PowerShell tool for reviewing removable Appx package bundles, actively tested on Windows 10, Windows 11, and supported Windows Server releases through Windows Server 2025. It is written in PowerShell 5.1 for compatibility reasons.
 
